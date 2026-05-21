@@ -7,6 +7,10 @@ Advanced Cybersecurity Port Scanner built using Python and CustomTkinter.
 NetX Scanner PRO is a futuristic multithreaded cybersecurity desktop application designed for network analysis, vulnerability assessment, and port scanning with a modern cyberpunk interface.
 
 ---
+# 🎥 Project Demo Video
+
+▶️ Demo Link:https://go.screenpal.com/watch/cOhrqqntEBY
+---
 
 # 🚀 Features
 
